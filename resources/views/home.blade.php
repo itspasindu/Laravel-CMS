@@ -4,7 +4,7 @@
 
 @section('content')
     <section class="fade-up mb-10 overflow-hidden rounded-[28px] border border-slate-200/80 bg-white/80 p-8 shadow-sm backdrop-blur sm:p-10">
-        <p class="cms-chip">Campus bulletin</p>
+        <p class="cms-chip">Campus bulletin version 1</p>
         <h1 class="cms-brand mt-4 text-4xl font-semibold text-[var(--cms-ink)] sm:text-5xl">
             {{ config('app.name', 'Dummy CMS v1.07') }}
         </h1>
